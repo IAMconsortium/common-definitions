@@ -44,11 +44,8 @@ native_regions:
 
 common_regions:
   - European Union (R9):
-    - Albania
     - Austria
-    - Belarus
     - Belgium
-    - Bosnia and Herzegovina
     - Bulgaria
     - Croatia
     - Cyprus
@@ -60,114 +57,46 @@ common_regions:
     - Germany
     - Greece
     - Hungary
-    - Iceland
     - Ireland
     - Italy
     - Latvia
     - Lithuania
     - Luxembourg
-    - Malta
-    - Moldova
-    - Montenegro
     - Netherlands
-    - North Macedonia
-    - Norway
+    - Malta
     - Poland
     - Portugal
     - Romania
-    - Russian Federation
-    - Serbia
     - Slovakia
     - Slovenia
     - Spain
     - Sweden
-    - Switzerland
-    - Turkey
-    - Ukraine
-    - United Kingdom
-  - Europe (R10):
-    - Albania
-    - Austria
-    - Belarus
-    - Belgium
-    - Bosnia and Herzegovina
-    - Bulgaria
-    - Croatia
-    - Cyprus
-    - Czechia
-    - Denmark
-    - Estonia
-    - Finland
-    - France
-    - Germany
-    - Greece
-    - Hungary
-    - Iceland
-    - Ireland
-    - Italy
-    - Latvia
-    - Lithuania
-    - Luxembourg
-    - Malta
-    - Moldova
-    - Montenegro
-    - Netherlands
-    - North Macedonia
-    - Norway
-    - Poland
-    - Portugal
-    - Romania
-    - Russian Federation
-    - Serbia
-    - Slovakia
-    - Slovenia
-    - Spain
-    - Sweden
-    - Switzerland
-    - Turkey
-    - Ukraine
-    - United Kingdom
-  # G20 members
   - European Union and United Kingdom:
-      - Albania
-      - Austria
-      - Belarus
-      - Belgium
-      - Bosnia and Herzegovina
-      - Bulgaria
-      - Croatia
-      - Cyprus
-      - Czechia
-      - Denmark
-      - Estonia
-      - Finland
-      - France
-      - Germany
-      - Greece
-      - Hungary
-      - Iceland
-      - Ireland
-      - Italy
-      - Latvia
-      - Lithuania
-      - Luxembourg
-      - Malta
-      - Moldova
-      - Montenegro
-      - Netherlands
-      - North Macedonia
-      - Norway
-      - Poland
-      - Portugal
-      - Romania
-      - Russian Federation
-      - Serbia
-      - Slovakia
-      - Slovenia
-      - Spain
-      - Sweden
-      - Switzerland
-      - Turkey
-      - Ukraine
-      - United Kingdom
-
+    - Austria
+    - Belgium
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Netherlands
+    - Malta
+    - Poland
+    - Portugal
+    - Romania
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - United Kingdom
