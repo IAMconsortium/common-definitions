@@ -1,0 +1,173 @@
+model: BALMOREL 6108376
+native_regions:
+  - ALBANIA: BALMOREL 6108376|Albania
+  - AUSTRIA: BALMOREL 6108376|Austria
+  - BELARUS: BALMOREL 6108376|Belarus
+  - BELGIUM: BALMOREL 6108376|Belgium
+  - BOSNIA_AND_HERZEGOVINA: BALMOREL 6108376|Bosnia and Herzegovina
+  - BULGARIA: BALMOREL 6108376|Bulgaria
+  - CROATIA: BALMOREL 6108376|Croatia
+  - CYPRUS: BALMOREL 6108376|Cyprus
+  - CZECH_REPUBLIC: BALMOREL 6108376|Czechia
+  - DENMARK: BALMOREL 6108376|Denmark
+  - ESTONIA: BALMOREL 6108376|Estonia
+  - FINLAND: BALMOREL 6108376|Finland
+  - FRANCE: BALMOREL 6108376|France
+  - GERMANY: BALMOREL 6108376|Germany
+  - GREECE: BALMOREL 6108376|Greece
+  - HUNGARY: BALMOREL 6108376|Hungary
+  - ICELAND: BALMOREL 6108376|Iceland
+  - IRELAND: BALMOREL 6108376|Ireland
+  - ITALY: BALMOREL 6108376|Italy
+  - LATVIA: BALMOREL 6108376|Latvia
+  - LITHUANIA: BALMOREL 6108376|Lithuania
+  - LUXEMBOURG: BALMOREL 6108376|Luxembourg
+  - MALTA: BALMOREL 6108376|Malta
+  - MOLDOVA: BALMOREL 6108376|Moldova
+  - MONTENEGRO: BALMOREL 6108376|Montenegro
+  - NETHERLANDS: BALMOREL 6108376|Netherlands
+  - NORTH_MACEDONIA: BALMOREL 6108376|North Macedonia
+  - NORWAY: BALMOREL 6108376|Norway
+  - POLAND: BALMOREL 6108376|Poland
+  - PORTUGAL: BALMOREL 6108376|Portugal
+  - ROMANIA: BALMOREL 6108376|Romania
+  - RUSSIA: BALMOREL 6108376|Russian Federation
+  - SERBIA: BALMOREL 6108376|Serbia
+  - SLOVAKIA: BALMOREL 6108376|Slovakia
+  - SLOVENIA: BALMOREL 6108376|Slovenia
+  - SPAIN: BALMOREL 6108376|Spain
+  - SWEDEN: BALMOREL 6108376|Sweden
+  - SWITZERLAND: BALMOREL 6108376|Switzerland
+  - TURKEY: BALMOREL 6108376|Turkey
+  - UKRAINE: BALMOREL 6108376|Ukraine
+  - UNITED_KINGDOM: BALMOREL 6108376|United Kingdom
+
+common_regions:
+  - European Union (R9):
+    - Albania
+    - Austria
+    - Belarus
+    - Belgium
+    - Bosnia and Herzegovina
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Iceland
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Moldova
+    - Montenegro
+    - Netherlands
+    - North Macedonia
+    - Norway
+    - Poland
+    - Portugal
+    - Romania
+    - Russian Federation
+    - Serbia
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - Switzerland
+    - Turkey
+    - Ukraine
+    - United Kingdom
+  - Europe (R10):
+    - Albania
+    - Austria
+    - Belarus
+    - Belgium
+    - Bosnia and Herzegovina
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Iceland
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Moldova
+    - Montenegro
+    - Netherlands
+    - North Macedonia
+    - Norway
+    - Poland
+    - Portugal
+    - Romania
+    - Russian Federation
+    - Serbia
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - Switzerland
+    - Turkey
+    - Ukraine
+    - United Kingdom
+  # G20 members
+  - European Union and United Kingdom:
+      - Albania
+      - Austria
+      - Belarus
+      - Belgium
+      - Bosnia and Herzegovina
+      - Bulgaria
+      - Croatia
+      - Cyprus
+      - Czechia
+      - Denmark
+      - Estonia
+      - Finland
+      - France
+      - Germany
+      - Greece
+      - Hungary
+      - Iceland
+      - Ireland
+      - Italy
+      - Latvia
+      - Lithuania
+      - Luxembourg
+      - Malta
+      - Moldova
+      - Montenegro
+      - Netherlands
+      - North Macedonia
+      - Norway
+      - Poland
+      - Portugal
+      - Romania
+      - Russian Federation
+      - Serbia
+      - Slovakia
+      - Slovenia
+      - Spain
+      - Sweden
+      - Switzerland
+      - Turkey
+      - Ukraine
+      - United Kingdom
+
