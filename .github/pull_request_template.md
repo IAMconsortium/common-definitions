@@ -22,9 +22,22 @@
 
 # Project
 
-**Please specify for which project(s) this model registration is intended (for now):**
-- Project
+**IIASA Scenario Explorer instance:** Specify the IIASA Scenario Explorer instance
+for which this model registration is intended (for now):
+
+- Instance name
+
+# Model registration
+
+*Add any relevant clarification on regions, variables, mappings, etc., here.*
+
+See the ECE documentation for [region](https://docs.ece.iiasa.ac.at/standards/regions.html)
+and [variable](https://docs.ece.iiasa.ac.at/standards/variables.html) definitions.
+
+**Important: Do not add region definitions for standard ISO3 country-level resolution.**
+**Region mappings may still be applicable.**
 
 # Further information
 
-*Add any relevant clarification on regions, variables, mappings, etc., here*
+*Add other relevant information here, such as scientific publications,*
+*associated scientific projects, or funding information.*
