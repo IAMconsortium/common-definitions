@@ -22,8 +22,8 @@
 
 # Project
 
-**IIASA Scenario Explorer instance:** Specify the IIASA Scenario Explorer instance
-for which this model registration is intended (for now):
+**IIASA Scenario Explorer instance:** Specify the IIASA Scenario Explorer instance(s)
+for which this model registration is intended:
 
 - Instance name
 
