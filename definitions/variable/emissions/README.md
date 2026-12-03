@@ -3,17 +3,18 @@
 This guide shows how the variables for CO<sub>2</sub> emissions and carbon removal in this folder relate to each other, with the terms for agriculture, forestry and other land use (AFOLU) in more detail. Their definitions are in the YAML files. In the figure, AFOLU terms are $\color{#4c8c3f}{\textsf{green}}$ and all other terms $\color{#9370DB}{\textsf{purple}}$. The signs show how each term enters net emissions.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 600}}}%%
 flowchart LR
-  G["+ Gross Emissions|CO2"] --> E["Emissions|CO2 (net)"]
+  G["+&nbsp;Gross Emissions|CO2"] --> E["Emissions|CO2 (net)"]
   C["− Carbon Removal"] --> E
-  N["+ Net Carbon Cycling"] --> E
-  GA["+ Gross Emissions|CO2|AFOLU<br/>e.g. permanent deforestation"] --> G
-  GE["+ Gross Emissions|CO2|Energy and Industrial Processes, ..."] --> G
+  N["+&nbsp;Net Carbon Cycling"] --> E
+  GA["+&nbsp;Gross Emissions|CO2|AFOLU<br/>e.g. permanent deforestation"] --> G
+  GE["+&nbsp;Gross Emissions|CO2|Energy and Industrial Processes, ..."] --> G
   CL["− Carbon Removal|Land Use<br/>e.g. re/afforestation"] --> C
   CT["− Carbon Removal|Long-Lived Materials|Timber<br/>sawnwood, wood-based panels"] --> C
   CO["− Carbon Removal|Geological Storage, ...<br/>e.g. BECCS, DACCS"] --> C
-  NA["+ Net Carbon Cycling|AFOLU<br/>e.g. wood harvest and regrowth"] --> N
-  NO["+ Net Carbon Cycling|Other"] --> N
+  NA["+&nbsp;Net Carbon Cycling|AFOLU<br/>e.g. wood harvest and regrowth"] --> N
+  NO["+&nbsp;Net Carbon Cycling|Other"] --> N
   classDef afolu fill:#e3f1df,stroke:#4c8c3f
   class GA,CL,CT,NA afolu
 ```
