@@ -1,0 +1,134 @@
+model: BALMOREL 6108376
+native_regions:
+  - Albania: BALMOREL 6108376|Albania
+  - Austria: BALMOREL 6108376|Austria
+  - Belgium: BALMOREL 6108376|Belgium
+  - Bosnia and Herzegovina: BALMOREL 6108376|Bosnia and Herzegovina
+  - Bulgaria: BALMOREL 6108376|Bulgaria
+  - Croatia: BALMOREL 6108376|Croatia
+  - Cyprus: BALMOREL 6108376|Cyprus
+  - Czechia: BALMOREL 6108376|Czechia
+  - Denmark: BALMOREL 6108376|Denmark
+  - Estonia: BALMOREL 6108376|Estonia
+  - Finland: BALMOREL 6108376|Finland
+  - France: BALMOREL 6108376|France
+  - Germany: BALMOREL 6108376|Germany
+  - Greece: BALMOREL 6108376|Greece
+  - Hungary: BALMOREL 6108376|Hungary
+  - Ireland: BALMOREL 6108376|Ireland
+  - Italy: BALMOREL 6108376|Italy
+  - Latvia: BALMOREL 6108376|Latvia
+  - Lithuania: BALMOREL 6108376|Lithuania
+  - Luxembourg: BALMOREL 6108376|Luxembourg
+  - Malta: BALMOREL 6108376|Malta
+  - Montenegro: BALMOREL 6108376|Montenegro
+  - Netherlands: BALMOREL 6108376|Netherlands
+  - North Macedonia: BALMOREL 6108376|North Macedonia
+  - Norway: BALMOREL 6108376|Norway
+  - Poland: BALMOREL 6108376|Poland
+  - Portugal: BALMOREL 6108376|Portugal
+  - Romania: BALMOREL 6108376|Romania
+  - Serbia: BALMOREL 6108376|Serbia
+  - Slovakia: BALMOREL 6108376|Slovakia
+  - Slovenia: BALMOREL 6108376|Slovenia
+  - Spain: BALMOREL 6108376|Spain
+  - Sweden: BALMOREL 6108376|Sweden
+  - Switzerland: BALMOREL 6108376|Switzerland
+  - Turkey: BALMOREL 6108376|Turkey
+  - United Kingdom: BALMOREL 6108376|United Kingdom
+
+common_regions:
+  - European Union (R9):
+    - Austria
+    - Belgium
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Netherlands
+    - Poland
+    - Portugal
+    - Romania
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+  - Europe (R10):
+    - Albania
+    - Austria
+    - Belgium
+    - Bosnia and Herzegovina
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Montenegro
+    - Netherlands
+    - North Macedonia
+    - Norway
+    - Poland
+    - Portugal
+    - Romania
+    - Serbia
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - Switzerland
+    - Turkey
+    - United Kingdom
+  - European Union and United Kingdom:
+    - Austria
+    - Belgium
+    - Bulgaria
+    - Croatia
+    - Cyprus
+    - Czechia
+    - Denmark
+    - Estonia
+    - Finland
+    - France
+    - Germany
+    - Greece
+    - Hungary
+    - Ireland
+    - Italy
+    - Latvia
+    - Lithuania
+    - Luxembourg
+    - Malta
+    - Netherlands
+    - Poland
+    - Portugal
+    - Romania
+    - Slovakia
+    - Slovenia
+    - Spain
+    - Sweden
+    - United Kingdom
