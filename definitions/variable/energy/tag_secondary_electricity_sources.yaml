@@ -6,10 +6,37 @@
         description: purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass
           in combination with carbon capture and storage (CCS)
+    - Biomass|w/ CCS|Supercritical Steam Cyle:
+        description: supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
+        tier: ^1
+    - Biomass|w/ CCS|Ultra-supercritical Steam Cyle:
+        description: ultra-supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
+        tier: ^1
+    - Biomass|w/ CCS|Internal Gasification Combined Cyle:
+        description: internal gasification combined cycle (IGCC) purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
     - Biomass|w/o CCS:
         description: purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass
           without carbon capture and storage (CCS)
+    - Biomass|w/o CCS|Subcritical Steam Cyle:
+        description: subcritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
+        tier: ^1
+    - Biomass|w/o CCS|Supercritical Steam Cyle:
+        description: supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
+        tier: ^1
+    - Biomass|w/o CCS|Ultra-supercritical Steam Cyle:
+        description: ultra-supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
+        tier: ^1
+    - Biomass|w/o CCS|Internal Gasification Combined Cyle:
+        description: internal gasification combined cycle (IGCC) purpose-grown bioenergy crops, biogas, crop and forestry residue,
+          municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
+        tier: ^1
 
     - Non-Biomass Renewables:
         description: hydro, wind, solar, geothermal, ocean, and other renewable sources
@@ -24,6 +51,9 @@
         description: photovoltaics (PV)
     - Solar|PV|Residential:
         description: residential rooftop photovoltaics (PV)
+        tier: ^1
+    - Solar|PV|Residential and Commercial:
+        description: residential and commercial rooftop photovoltaics (PV)
         tier: ^1
     - Solar|PV|Commercial:
         description: commercial rooftop photovoltaics (PV)
@@ -54,6 +84,18 @@
 
     - Nuclear:
         description: nuclear power
+    - Nuclear|Generation II:
+        description: nuclear power generation II reactors
+        tier: ^1
+    - Nuclear|Generation III:
+        description: nuclear power generation III reactors
+        tier: ^1
+    - Nuclear|Generation III+:
+        description: nuclear power generation III+ reactors
+        tier: ^1
+    - Nuclear|Generation IV:
+        description: nuclear power generation IV reactors
+        tier: ^1
     - Hydrogen:
         description: hydrogen
     - Ammonia:
@@ -81,14 +123,47 @@
     - Gas|w/ CCS:
         description: natural gas (fossil methane) in combination with carbon capture
           and storage (CCS)
+    - Gas|w/ CCS|Combined Cycle:
+        description: natural gas (fossil methane) in combination with carbon capture and storage (CCS)
+        tier: ^1
     - Gas|w/o CCS:
         description: natural gas (fossil methane) without carbon capture and storage (CCS)
+    - Gas|w/o CCS|Steam Cycle:
+        description: natural gas (fossil methane) without carbon capture and storage (CCS)
+        tier: ^1
+    - Gas|w/o CCS|Gas Turbine Open Cycle:
+        description: natural gas (fossil methane) without carbon capture and storage (CCS)
+        tier: ^1
+    - Gas|w/o CCS|Combined Cycle:
+        description: natural gas (fossil methane) without carbon capture and storage (CCS)
+        tier: ^1
     - Coal:
         description: coal including lignite
     - Coal|w/ CCS:
         description: coal including lignite in combination with carbon capture and
           storage (CCS)
+    - Coal|w/ CCS|Supercritical Steam Cyle:
+        description: supercritical steam cycle coal including lignite with carbon capture and storage (CCS)
+        tier: ^1
+    - Coal|w/ CCS|Ultra-supercritical Steam Cyle:
+        description: ultra-supercritical steam cycle coal including lignite with carbon capture and storage (CCS)
+        tier: ^1
+    - Coal|w/ CCS|Internal Gasification Combined Cyle:
+        description: internal gasification combined cycle (IGCC) coal including lignite with carbon capture and storage (CCS)
+        tier: ^1
     - Coal|w/o CCS:
         description: coal including lignite without carbon capture and storage (CCS)
+    - Coal|w/o CCS|Subcritical Steam Cyle:
+        description: subcritical steam cycle coal including lignite without carbon capture and storage (CCS)
+        tier: ^1
+    - Coal|w/o CCS|Supercritical Steam Cyle:
+        description: supercritical steam cycle coal including lignite without carbon capture and storage (CCS)
+        tier: ^1
+    - Coal|w/o CCS|Ultra-supercritical Steam Cyle:
+        description: ultra-supercritical steam cycle coal including lignite without carbon capture and storage (CCS)
+        tier: ^1
+    - Coal|w/o CCS|Internal Gasification Combined Cyle:
+        description: internal gasification combined cycle (IGCC) coal including lignite without carbon capture and storage (CCS)
+        tier: ^1
     - Other:
         description: sources that do not fit any other category
