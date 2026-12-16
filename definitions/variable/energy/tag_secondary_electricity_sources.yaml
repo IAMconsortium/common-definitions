@@ -14,7 +14,7 @@
         description: ultra-supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
         tier: ^1
-    - Biomass|w/ CCS|Internal Gasification Combined Cyle:
+    - Biomass|w/ CCS|Internal Gasification Combined Cycle:
         description: internal gasification combined cycle (IGCC) purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
     - Biomass|w/o CCS:
