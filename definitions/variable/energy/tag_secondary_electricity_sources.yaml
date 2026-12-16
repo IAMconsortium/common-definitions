@@ -6,7 +6,7 @@
         description: purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass
           in combination with carbon capture and storage (CCS)
-    - Biomass|w/ CCS|Supercritical Steam Cyle:
+    - Biomass|w/ CCS|Supercritical Steam Cycle:
         description: supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass with carbon capture and storage (CCS)
         tier: ^1
