@@ -25,7 +25,7 @@
         description: subcritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
         tier: ^1
-    - Biomass|w/o CCS|Supercritical Steam Cyle:
+    - Biomass|w/o CCS|Supercritical Steam Cycle:
         description: supercritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
         tier: ^1
