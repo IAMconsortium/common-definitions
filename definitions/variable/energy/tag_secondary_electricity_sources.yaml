@@ -21,7 +21,7 @@
         description: purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass
           without carbon capture and storage (CCS)
-    - Biomass|w/o CCS|Subcritical Steam Cyle:
+    - Biomass|w/o CCS|Subcritical Steam Cycle:
         description: subcritical steam cycle purpose-grown bioenergy crops, biogas, crop and forestry residue,
           municipal solid waste bioenergy and traditional biomass without carbon capture and storage (CCS)
         tier: ^1
