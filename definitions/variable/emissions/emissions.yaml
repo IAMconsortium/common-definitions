@@ -531,7 +531,6 @@
       and direct ocean capture.
     unit: "{Level-3 Species}"
     tier: 2
-    upper_bound: 0
     notes: This timeseries should be reported as negative values so that subcategories
       of emissions add up to net emissions 'Emissions|{Level-3 Species}'.
       For a breakdown of carbon removals, see the 'Carbon Removal|*' variables.
