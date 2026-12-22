@@ -32,22 +32,43 @@
 
 - Population|Poverty|Extreme Poverty:
     description: Number of people living in extreme poverty with income
-      below USD_2017 2.15 PPP per day (World Bank definition)
+      below USD_2021 3.00 PPP per day (World Bank definition)
     unit: million
     sdg: 1
     shape: Population|Extreme Poverty|International poverty line
 
 - Population|Poverty|LMIC Poverty Line:
-    description: Number of people living in poverty with income with income
-      below USD_2017 3.65 PPP per day (World Bank LMIC definition)
+    description: Number of people living in poverty with income
+      below USD_2021 4.20 PPP per day (World Bank LMIC definition)
     unit: million
     sdg: 1
 
 - Population|Poverty|UMIC Poverty Line:
     description: Number of people living in poverty with income
-      below USD_2017 6.85 PPP per day (World Bank UMIC definition)
+      below USD_2021 8.30 PPP per day (World Bank UMIC definition)
     unit: million
     sdg: 1
+
+- Population|Poverty|Extreme Poverty [Share]:
+    description: Share of population living below the international poverty line
+    unit: '%'
+    range: [ 0, 100 ]
+    sdg: 1
+    weight: Population
+
+- Population|Poverty|LMIC Poverty Line [Share]:
+    description: Share of population living below the LMIC poverty line
+    unit: '%'
+    range: [ 0, 100 ]
+    sdg: 1
+    weight: Population
+
+- Population|Poverty|UMIC Poverty Line [Share]:
+    description: Share of population living below the UMIC poverty line
+    unit: '%'
+    range: [ 0, 100 ]
+    sdg: 1
+    weight: Population
 
 - Population|Risk of Hunger:
     description: Population at risk of hunger, calculated by multipling total population
