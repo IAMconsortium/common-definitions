@@ -13,8 +13,8 @@
     tier: 1
     lower_bound: 0
     notes: Values should be reported as positive numbers.
-- Carbon Removal|Geological Storage|{Geogological Storage Source}:
-    description: Gross removals of carbon dioxide (CO2) through {Geogological Storage Source}
+- Carbon Removal|Geological Storage|{Geological Storage Source}:
+    description: Gross removals of carbon dioxide (CO2) through {Geological Storage Source}
     unit: Mt CO2/yr
     tier: 1
     lower_bound: 0

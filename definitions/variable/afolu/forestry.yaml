@@ -22,7 +22,7 @@
     unit: million m3/yr
     tier: 1
 - Forestry Production|Roundwood|{Raw Products}:
-    description: Prodution of {Raw Products}
+    description: Production of {Raw Products}
     unit: million m3/yr
     tier: 2
 
