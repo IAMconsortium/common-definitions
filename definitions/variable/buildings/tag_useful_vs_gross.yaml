@@ -1,7 +1,7 @@
 - useful vs. gross:
     - Useful:
-        description: Useful floorspace (i.e. floosrpace that is heated and used 
+        description: Useful floorspace (i.e. floorspace that is heated and used 
           directly)
     - Gross:
-        description: Gross floorspace (i.e. useful floosrpace plus unused floosrpace
+        description: Gross floorspace (i.e. useful floorspace plus unused floorspace
           stocks)

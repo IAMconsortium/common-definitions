@@ -1,6 +1,6 @@
 - Appliance group:
     - Cleaning:
-        description: Appliances used for cleaning, including vaccuum cleaners,
+        description: Appliances used for cleaning, including vacuum cleaners,
             dish washers, washing machines, clothes dryers, etc.
     - Cooling:
         description: Appliances used for space cooling, including air coolers,
@@ -9,10 +9,10 @@
         description: Appliances used for entertainment, including televisions, 
             computers, gaming, etc.
     - Refrigeration:
-        description: Appliances used for food refregeration and preservation,
+        description: Appliances used for food refrigeration and preservation,
             including refrigerators, freezers, etc.
     - Other:
-        description: Appliances used in housseholds not falling under the other
+        description: Appliances used in households not falling under the other
          categories
 
 - Appliance:

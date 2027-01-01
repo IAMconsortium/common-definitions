@@ -156,7 +156,7 @@
     description: Emissions of {Level-3 Species} from energy use in supply and demand sectors
       (IPCC category 1A, 1B) and from industrial processes (IPCC categories 1A2, 1A5, 2A, 2B, 2C, 2E),
       including emissions from international bunker fuels. This is the sum of sources and sinks, and
-      includes negative emisisons in these sectors, for instance from bioenergy with CCS (BECCS)
+      includes negative emissions in these sectors, for instance from bioenergy with CCS (BECCS)
     unit: "{Level-3 Species}"
     tier: 2
     lower_bound: "{Level-3 Species}"

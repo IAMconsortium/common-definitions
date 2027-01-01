@@ -70,7 +70,7 @@
     unit: EJ/yr
 
 - Primary Energy|Non-Biomass Renewables:
-    description: Primary energy consumption of renewable energy exluding biomass
+    description: Primary energy consumption of renewable energy excluding biomass
     unit: EJ/yr
 - Primary Energy|{Primary Non-Biomass Renewables}:
     description: Primary energy consumption of {Primary Non-Biomass Renewables}
@@ -106,7 +106,7 @@
 
 - Primary Energy|Secondary Energy Trade:
     description: Primary energy consumption from trade in secondary energy carriers that
-      cannot be unambiguoulsy mapped to one of the existing primary energy categories,
+      cannot be unambiguously mapped to one of the existing primary energy categories,
       e.g. electricity, hydrogen
     notes: Negative values indicate net exports of an energy carrier
     unit: EJ/yr
